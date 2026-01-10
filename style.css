@@ -3,13 +3,14 @@
   padding: 0px;
   box-sizing: border-box;
   font-family: Arial, Helvetica, sans-serif;
+  /* background-color: #EE82EE; */
 }
 html {
   scroll-behavior: smooth;
 }
 body {
   background-color: black;
-  color: wheat;
+  color: black;
 }
 .title {
   text-align: center;
@@ -26,21 +27,23 @@ body {
 }
 .intropara {
   text-align: center;
-  font-size: 12px;
-  color: wheat;
+  font-size: 20px;
+  color: #ee82ee;
   margin-top: 20px;
 }
 .navlist1 {
   display: inline;
 }
 nav {
-  background-color: aqua;
+  /* background-color: */
+ background-image: linear-gradient( 91.7deg,  rgba(231,246,111,1) 6.9%, rgba(248,126,197,1) 49%, rgba(108,114,241,1) 90% );
   height: 40px;
   padding: 10px;
   width: 530px;
   margin: 10px auto;
   border-radius: 20px;
-  border: 2px ridge blue;
+  border: 3px ridge #ee82ee;
+  color: #00bfff;
 }
 .listitem {
   color: black;
@@ -48,23 +51,32 @@ nav {
   font-weight: 550px;
   padding: 0px 10px;
 }
-section,footer {
-  background-color: rgb(4, 4, 99);
-  border: 2px solid aqua;
+section,
+footer {
+  /* background-color: rgb(4, 4, 99); */
+  /* background-color: palegoldenrod; */
+  background-image: linear-gradient(
+    101.9deg,
+    rgba(239, 151, 189, 1) -13.9%,
+    rgba(204, 239, 243, 1) 34.6%,
+    rgba(227, 241, 202, 1) 54.2%,
+    rgba(237, 187, 187, 1) 88.6%
+  );
+  border: 2px solid #ff0099;
   width: 90%;
   margin: 20px auto;
   border-radius: 20px;
   padding: 30px 50px;
-  box-shadow: 3px 5px 20px rgb(210, 142, 15);
+  box-shadow: 3px 5px 20px #40e0d0;
   transition: all 0.3s ease-in-out;
 }
-section:hover{
+section:hover {
   transform: scale(1.05);
   transform: translatey(-5px);
   /* transform: rotate(1deg); */
 }
-footer:hover{
-   transform: scale(1.05);
+footer:hover {
+  transform: scale(1.05);
   transform: translatey(-5px);
 }
 .section-title {
